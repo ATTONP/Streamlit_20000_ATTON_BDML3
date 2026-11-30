@@ -1,0 +1,13 @@
+streamlit>=1.57
+pandas
+numpy
+pyarrow
+duckdb
+requests
+plotly
+altair
+matplotlib
+seaborn
+missingno
+scipy
+prophet
