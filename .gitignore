@@ -1,0 +1,19 @@
+# Fichiers générés automatiquement par Python
+__pycache__/
+*.pyc
+
+# Environnements virtuels
+venv/
+.venv/
+
+# Pages brutes téléchargées par scripts/datadrill_2000.py (des centaines de petits fichiers)
+data/raw/
+# Fichier temporaire pendant l'assemblage du parquet
+*.tmp.parquet
+
+# Fichiers système et d'éditeur
+.DS_Store
+.vscode/
+
+# Secrets Streamlit
+.streamlit/secrets.toml
